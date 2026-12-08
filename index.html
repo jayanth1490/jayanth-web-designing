@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the beautiful destinations, culture, hills, temples and beaches of Tamil Nadu.">
+  <title>Explore Tamil Nadu | Discover the South</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Explore Tamil Nadu home">
+      <span class="brand-mark">TN</span>
+      <span>Explore <b>Tamil Nadu</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="active">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-contact">Plan a Trip</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">THE LAND OF CULTURE & HERITAGE</p>
+        <h1>Find your next<br><em>beautiful</em> story.</h1>
+        <p class="hero-copy">From misty hill stations to ancient temples and golden shores, discover the many wonders of Tamil Nadu.</p>
+        <a class="button button-primary" href="#destinations">Explore destinations <span>→</span></a>
+      </div>
+      <div class="hero-note"><span class="note-line"></span> SOUTH INDIA · TIMELESS EXPERIENCES</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div>
+        <p class="eyebrow">VANAKKAM, TRAVELLER</p>
+        <h2>A journey through<br><em>many worlds.</em></h2>
+      </div>
+      <p class="intro-copy">Tamil Nadu brings together rich traditions, remarkable architecture, peaceful coastlines and refreshing mountain escapes. Choose a place, follow your curiosity and make memories along the way.</p>
+    </section>
+
+    <section class="destinations section-wrap" id="destinations">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PLACES TO FALL IN LOVE WITH</p>
+          <h2>Explore destinations</h2>
+        </div>
+        <p class="section-subtitle">A little inspiration for your next getaway.</p>
+      </div>
+
+      <div class="discover-tools">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input type="search" id="searchInput" placeholder="Search a destination..." aria-label="Search destinations">
+        </label>
+        <div class="filter-list" role="group" aria-label="Filter destinations">
+          <button class="filter-btn selected" data-filter="all">All places</button>
+          <button class="filter-btn" data-filter="hills">Hill stations</button>
+          <button class="filter-btn" data-filter="heritage">Heritage</button>
+          <button class="filter-btn" data-filter="coast">Coastal</button>
+        </div>
+      </div>
+
+      <div class="destination-grid" id="destinationGrid">
+        <article class="destination-card" data-category="hills" data-name="Ooty">
+          <div class="card-image image-ooty"><span class="card-tag">HILL STATION</span></div>
+          <div class="card-body"><div class="card-meta">THE NILGIRIS</div><h3>Ooty</h3><p>Tea gardens, cool mountain air and scenic train journeys.</p><a href="#contact" class="text-link">Discover Ooty <span>↗</span></a></div>
+        </article>
+        <article class="destination-card" data-category="heritage" data-name="Madurai">
+          <div class="card-image image-madurai"><span class="card-tag">HERITAGE</span></div>
+          <div class="card-body"><div class="card-meta">CULTURAL CAPITAL</div><h3>Madurai</h3><p>Explore the lively streets and celebrated temple architecture.</p><a href="#contact" class="text-link">Discover Madurai <span>↗</span></a></div>
+        </article>
+        <article class="destination-card" data-category="hills" data-name="Kodaikanal">
+          <div class="card-image image-kodaikanal"><span class="card-tag">HILL STATION</span></div>
+          <div class="card-body"><div class="card-meta">PRINCESS OF HILL STATIONS</div><h3>Kodaikanal</h3><p>Quiet lakes, pine forests and beautiful mist-covered views.</p><a href="#contact" class="text-link">Discover Kodaikanal <span>↗</span></a></div>
+        </article>
+        <article class="destination-card" data-category="coast" data-name="Kanyakumari">
+          <div class="card-image image-kanyakumari"><span class="card-tag">COASTAL</span></div>
+          <div class="card-body"><div class="card-meta">LAND'S END</div><h3>Kanyakumari</h3><p>Memorable seascapes where three bodies of water meet.</p><a href="#contact" class="text-link">Discover Kanyakumari <span>↗</span></a></div>
+        </article>
+        <article class="destination-card" data-category="heritage" data-name="Thanjavur">
+          <div class="card-image image-thanjavur"><span class="card-tag">HERITAGE</span></div>
+          <div class="card-body"><div class="card-meta">CHOLA LEGACY</div><h3>Thanjavur</h3><p>Discover grand architecture, art and a celebrated cultural past.</p><a href="#contact" class="text-link">Discover Thanjavur <span>↗</span></a></div>
+        </article>
+        <article class="destination-card" data-category="coast" data-name="Rameswaram">
+          <div class="card-image image-rameswaram"><span class="card-tag">COASTAL</span></div>
+          <div class="card-body"><div class="card-meta">ISLAND ESCAPE</div><h3>Rameswaram</h3><p>Peaceful shores, sea bridges and a unique island atmosphere.</p><a href="#contact" class="text-link">Discover Rameswaram <span>↗</span></a></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No destinations found. Try another search.</p>
+    </section>
+
+    <section class="experience-band" id="experiences">
+      <div class="experience-inner">
+        <p class="eyebrow light">MORE THAN A DESTINATION</p>
+        <h2>Feel the spirit<br>of Tamil Nadu.</h2>
+        <p>Every journey has a flavour, a rhythm and a story. Experience local food, colourful festivals, traditional crafts and warm hospitality.</p>
+        <a href="#contact" class="button button-outline">Start exploring <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow">LET'S PLAN SOMETHING BEAUTIFUL</p>
+        <h2>Your Tamil Nadu<br><em>story starts here.</em></h2>
+        <p>Have a destination in mind? Send a simple enquiry and start planning your trip.</p>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <label for="visitorName">Your name</label>
+        <input id="visitorName" name="name" type="text" placeholder="Enter your name" required>
+        <label for="visitorEmail">Email address</label>
+        <input id="visitorEmail" name="email" type="email" placeholder="you@example.com" required>
+        <label for="visitorPlace">Destination of interest</label>
+        <select id="visitorPlace" name="destination" required>
+          <option value="">Choose a destination</option>
+          <option>Ooty</option><option>Madurai</option><option>Kodaikanal</option>
+          <option>Kanyakumari</option><option>Thanjavur</option><option>Rameswaram</option>
+        </select>
+        <button class="button button-primary submit-button" type="submit">Send enquiry <span>→</span></button>
+        <p class="form-message" id="formMessage" role="status"></p>
+        <small>This is a front-end demonstration form; it does not send data to a server.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">TN</span><span>Explore <b>Tamil Nadu</b></span></a>
+    <p>Discover the beauty. Respect the culture. Travel responsibly.</p>
+    <span class="copyright">© 2026 Explore Tamil Nadu · Student Web Design Project</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
